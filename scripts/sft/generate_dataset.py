@@ -6,7 +6,7 @@ import pandas as pd
 
 # Set fixed opponents if you want to run games with specific models. Otherwise, the script randomly samples models from MODELS.
 # E.g., FIXED_OPPONENTS = {"meta-llama/llama-3.3-70b-instruct": "default", "qwen/qwen-3.5-70b-instruct": "default"}
-FIXED_OPPONENTS = {"x-ai/grok-4-fast": "default", "meta-llama/llama-3.3-70b-instruct": "default"}
+FIXED_OPPONENTS = {"x-ai/grok-4-fast": "default", "anthropic/claude-haiku-4.5": "default"}
 MODELS = {
     "meta-llama/llama-3.3-70b-instruct": "default",
     "openai/gpt-5": "default",

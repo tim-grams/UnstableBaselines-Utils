@@ -1,0 +1,21 @@
+model: local-chat-completions
+model_args:
+  model: "Qwen/Qwen3-4B-Base"
+  base_url: http://localhost:8000/v1/chat/completions
+  num_concurrent: 64
+tasks:
+  - aime25
+num_fewshot: 0
+samples: 40
+output_path: ./outputs/aime/
+log_samples: true
+apply_chat_template: true
+gen_kwargs:
+  max_gen_toks: 4096
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  until:
+    - "</s>"
+    - "<|im_end|>"
+    - "<|eot_id|>"
